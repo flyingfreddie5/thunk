@@ -91,3 +91,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Jobs to earn currency (Indra + Talia, Dec 23, 2026 evening, idea): users do jobs such as sharpening the axe, cleaning, etc. to earn in-game currency.
 - Axe Champ playtest (Indra, Dec 23, 2026 evening): played it; pretty basic, but a challenge where the target is rotating and trying to nail that throw is interesting.
 - Axe Champ playtest cont. (Indra, Dec 23, 2026 evening): ads were bad, graphics pretty mid.
+- Quality bar (Indra, Dec 23, 2026 evening): wants to build something much more high end (vs Axe Champ's mid graphics/bad ads).

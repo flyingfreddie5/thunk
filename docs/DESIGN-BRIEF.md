@@ -79,3 +79,6 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Accessory wear clock (Indra agreed Dec 23, 2026 evening): wear tracks throws / ritual use, not calendar time — wear is earned by throwing.
 - Tier ladder (Indra, Dec 23, 2026 evening): players start at a tier (e.g. Bronze) and graduate to next level based on combination of accuracy + reps; once a week a big tournament, winning it can move you up a level.
 - Tier rules (Indra, Dec 23, 2026 evening): YES to Cinderella — winning weekly tournament can jump you up a tier ahead of accuracy+reps. NO demotion — tiers are earned forever like belts; rating number underneath can fluctuate.
+- Open source (Indra, Dec 23, 2026 evening): create a GitHub page/repo for THUNK; all code open source. Local repo initialized ~/workspace/thunk (README + design brief + Boone card, first commit); awaiting Indra's GitHub account/repo to push to.
+- Name status (Indra, Dec 23, 2026 evening): THUNK is current pick but still open to changing it. Indra sending GitHub account details.
+- GitHub repo live (Dec 23, 2026 evening): https://github.com/flyingfreddie5/thunk — public, main branch, README + design brief + Boone card pushed. Indra GitHub: flyingfreddie5 (Madhatt3r). License TBD (his repos lean MIT, pickaxe Apache-2.0).

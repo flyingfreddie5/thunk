@@ -101,3 +101,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Sawyer canon (Indra, Dec 23, 2026 evening): he is 28, from Cedar Rapids, Iowa; dad owned a successful carpentry business.
 - Sawyer canon cont. (Indra, Dec 23, 2026 evening): still involved in dad's carpentry business, but looking for something else that would be his calling.
 - Odd job (Ani's suggestion, via Indra Dec 23, 2026 evening): painting the target.
+- Ani art (Indra, Dec 23, 2026 evening): Ani is working on handmade art designing Willa's accessories; Indra will send pictures for Lupin to incorporate in final art.

@@ -106,3 +106,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Slow duel pairing (Indra, Dec 24, 2026): paired with a bot or human, and that gets noted (transparent labeling).
 - Roster status (Indra, Dec 24, 2026): only sold on Willa, Boone, and Sawyer so far (Elias/June, Gus/Rosa not sold).
 - Character building ownership (Indra, Dec 24, 2026): Indra wants to take on character building himself.
+- Willa canon (Indra, Dec 24, 2026): 19, grew up poor, from Cleveland, Ohio, is a waitress.

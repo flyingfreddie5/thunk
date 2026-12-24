@@ -104,3 +104,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Ani art (Indra, Dec 23, 2026 evening): Ani is working on handmade art designing Willa's accessories; Indra will send pictures for Lupin to incorporate in final art.
 - Avatar progression (Indra, Dec 24, 2026): users select one of the 6 avatars to begin; if they get advanced they get to make a unique one for themselves.
 - Slow duel pairing (Indra, Dec 24, 2026): paired with a bot or human, and that gets noted (transparent labeling).
+- Roster status (Indra, Dec 24, 2026): only sold on Willa, Boone, and Sawyer so far (Elias/June, Gus/Rosa not sold).

@@ -89,3 +89,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Payment rails (Indra, Dec 23, 2026 evening): non-crypto game, but if people want to pay with something like SOL or USDC for accessories, that should be fine — crypto as optional payment rail only, never game layer/vocabulary.
 - Virtual currency (Indra, Dec 23, 2026 evening, idea): in-game currency used to purchase accessories etc.; users can buy said currency with dollars (and presumably earn it through ritual play).
 - Jobs to earn currency (Indra + Talia, Dec 23, 2026 evening, idea): users do jobs such as sharpening the axe, cleaning, etc. to earn in-game currency.
+- Axe Champ playtest (Indra, Dec 23, 2026 evening): played it; pretty basic, but a challenge where the target is rotating and trying to nail that throw is interesting.

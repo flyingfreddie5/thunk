@@ -94,3 +94,6 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Quality bar (Indra, Dec 23, 2026 evening): wants to build something much more high end (vs Axe Champ's mid graphics/bad ads).
 - Quality reference (Indra, Dec 23, 2026 evening): happy with at least Counter-Strike level, preferably more high end than that.
 - Name constraint (Indra, Dec 23, 2026 evening): game name should be one word.
+- Name brainstorm round 2 (Dec 23, 2026 evening): sound (THUNK, Thwack, Clunk), craft (Whetstone, Strop, Bevel, Grain), wood/place (Timber, Hearth, Kindling, Cordwood, Sawdust, Lane), ritual (Exhale, Settle, Windup, Release), tavern (Chits, Regulars, Till, Lastcall), character (Boone), abstract (Mound, Ring, Bullseye, Split, Stickit). THUNK vs Whetstone poles; Indra wants more ideas.
+- Name direction (Indra, Dec 23, 2026 evening): likes Keeper but not quite it.
+- Name status (Indra, Dec 23, 2026 evening): keep THUNK for now (after Keeper/Sawyer exploration).

@@ -107,3 +107,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Roster status (Indra, Dec 24, 2026): only sold on Willa, Boone, and Sawyer so far (Elias/June, Gus/Rosa not sold).
 - Character building ownership (Indra, Dec 24, 2026): Indra wants to take on character building himself.
 - Willa canon (Indra, Dec 24, 2026): 19, grew up poor, from Cleveland, Ohio, is a waitress.
+- Jack canon (Indra, Dec 24, 2026): homage to Talia's dad (passed away 2020). Jack, 63, from Oakland, CA. Cool guy, very smart and interesting, easy to talk to. Very successful tech career, now retired and having fun throwing axes.

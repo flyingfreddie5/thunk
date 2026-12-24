@@ -86,3 +86,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Ore rethink (Indra, Dec 23, 2026 evening, exploratory not decided): thinking maybe best to make THUNK completely a non-crypto project.
 - Ore rethink driver (Indra, Dec 23, 2026 evening): feedback from Talia; reasons are all of the above (app-store/regulatory friction, audience ceiling, purity/simplicity).
 - DECISION (Indra, Dec 23, 2026 evening, after Talia feedback): THUNK is completely a non-crypto project. No Ore layer, no front end, no toll. Monetization: premium accessories across the whole wardrobe (axes, gloves, boots, belts, jeans, hats, nose rings, etc.), not just premium axes.
+- Payment rails (Indra, Dec 23, 2026 evening): non-crypto game, but if people want to pay with something like SOL or USDC for accessories, that should be fine — crypto as optional payment rail only, never game layer/vocabulary.

@@ -35,4 +35,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 
 ## Open source
 
-All code will be open source. License to be finalized before first code lands (leaning Apache-2.0, matching the Ore starter app this project builds on).
+All code is open source under the [Apache License 2.0](LICENSE), matching the Ore starter app this project builds on.

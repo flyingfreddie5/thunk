@@ -99,3 +99,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Name status (Indra, Dec 23, 2026 evening): keep THUNK for now (after Keeper/Sawyer exploration).
 - Character roster (Indra, Dec 23, 2026 evening): Sawyer is the next character after Boone and Willa.
 - Sawyer canon (Indra, Dec 23, 2026 evening): he is 28, from Cedar Rapids, Iowa; dad owned a successful carpentry business.
+- Sawyer canon cont. (Indra, Dec 23, 2026 evening): still involved in dad's carpentry business, but looking for something else that would be his calling.

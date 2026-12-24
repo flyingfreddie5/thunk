@@ -102,3 +102,5 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Sawyer canon cont. (Indra, Dec 23, 2026 evening): still involved in dad's carpentry business, but looking for something else that would be his calling.
 - Odd job (Ani's suggestion, via Indra Dec 23, 2026 evening): painting the target.
 - Ani art (Indra, Dec 23, 2026 evening): Ani is working on handmade art designing Willa's accessories; Indra will send pictures for Lupin to incorporate in final art.
+- Avatar progression (Indra, Dec 24, 2026): users select one of the 6 avatars to begin; if they get advanced they get to make a unique one for themselves.
+- Slow duel pairing (Indra, Dec 24, 2026): paired with a bot or human, and that gets noted (transparent labeling).

@@ -82,3 +82,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Open source (Indra, Dec 23, 2026 evening): create a GitHub page/repo for THUNK; all code open source. Local repo initialized ~/workspace/thunk (README + design brief + Boone card, first commit); awaiting Indra's GitHub account/repo to push to.
 - Name status (Indra, Dec 23, 2026 evening): THUNK is current pick but still open to changing it. Indra sending GitHub account details.
 - GitHub repo live (Dec 23, 2026 evening): https://github.com/flyingfreddie5/thunk — public, main branch, README + design brief + Boone card pushed. Indra GitHub: flyingfreddie5 (Madhatt3r). License TBD (his repos lean MIT, pickaxe Apache-2.0).
+- Platform (Indra, Dec 23, 2026 evening): THUNK is really a mobile game (phone-first: gyro windup, breath mic, haptics). Stack discussion: Lupin lean TypeScript client (React Native/Expo production), Rust for backend/Ore layer; prototype approach TBD.

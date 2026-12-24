@@ -93,3 +93,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Axe Champ playtest cont. (Indra, Dec 23, 2026 evening): ads were bad, graphics pretty mid.
 - Quality bar (Indra, Dec 23, 2026 evening): wants to build something much more high end (vs Axe Champ's mid graphics/bad ads).
 - Quality reference (Indra, Dec 23, 2026 evening): happy with at least Counter-Strike level, preferably more high end than that.
+- Name constraint (Indra, Dec 23, 2026 evening): game name should be one word.

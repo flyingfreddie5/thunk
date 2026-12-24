@@ -90,3 +90,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Virtual currency (Indra, Dec 23, 2026 evening, idea): in-game currency used to purchase accessories etc.; users can buy said currency with dollars (and presumably earn it through ritual play).
 - Jobs to earn currency (Indra + Talia, Dec 23, 2026 evening, idea): users do jobs such as sharpening the axe, cleaning, etc. to earn in-game currency.
 - Axe Champ playtest (Indra, Dec 23, 2026 evening): played it; pretty basic, but a challenge where the target is rotating and trying to nail that throw is interesting.
+- Axe Champ playtest cont. (Indra, Dec 23, 2026 evening): ads were bad, graphics pretty mid.

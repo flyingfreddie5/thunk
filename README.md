@@ -35,4 +35,6 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 
 ## Open source
 
-All code is open source under the [Apache License 2.0](LICENSE), matching the Ore starter app this project builds on.
+All code is open source under the [Apache License 2.0](LICENSE).
+
+THUNK is completely non-crypto. Monetization is premium accessories across the whole wardrobe — axes, gloves, boots, belts, jeans, hats — bought because players love the ritual, never because the game nags.

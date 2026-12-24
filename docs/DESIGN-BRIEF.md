@@ -1,0 +1,81 @@
+# Ore Axe Game — Design Brief (Indra, Dec 22, 2026)
+
+Captured from Indra's own words during a late-night riff in Louisville, the night before his birthday. This is the spec to judge any prototype against.
+
+## The brief, in his words
+
+- "I want the user to feel it's him or her as they wind up the axe."
+- "It has to feel personal."
+- "Within one minute the user has to feel a reward and get engaged."
+- "I'd even want the user's breathing pattern to be felt."
+- "I would call it a success if I can drive even a small $5 Ore buy from every user."
+- "My issue with most 3rd parties is it's not magical."
+- "I'd rather have a user come in, get their frustration out by thumping an axe close to a target, feeling their breath, sweat and heartbeat, and walk away with a desire to come do it again when they are feeling like getting their frustration out, eventually making a $5 Ore purchase just because they enjoyed the ritual."
+- "I think it's important that users get to try a few free throws without having to create an account or hand over their email etc"
+- "Even that I'd want a subtle stablecoin/spl token buy option - unassuming, mostly absent only appears when user wants to own a piece of ore"
+- "Ofc i would want them to be able to buy with Apple Pay or whatever too"
+- "I was thinking a hidden magical thing could be (this would have to surprise the user) where once a month they suddenly get dropped staking rewards from any purchases they have made haha"
+- "Main feeling I want to evoke is one of ownership"
+
+## What this means as design
+
+- **Embodiment over management.** First-person, no avatar. The phone is the axe handle; swipe velocity is power, path is aim, release is the player's nerve. Skill chooses the tile, chance crowns it.
+- **Breath as mechanic.** Mic/gyro/haptics feel the player's breathing; the target settles as the player settles; release on the exhale is rewarded, marksman-style. The game learns the player's rhythm.
+- **Frustration release as the use case.** The game is a ritual people return to when they need to thump something, not a finance dashboard. Catharsis is the retention engine.
+- **One-minute reward loop.** Throw in the first seconds, suspense as other axes land, resolution at the round's end. Layered rewards: the thunk, personal bests, streaks, always-accumulating in-game currency; real Ore only at the top layer.
+- **Free first, $5 souvenir buy.** Success = a small $5 Ore purchase because the ritual was enjoyed, not staking. Dodges gambling-license problems; token as merchandise.
+- **Magic as the moat.** The fee structure taxes every frontend equally; nobody can copy a feeling. Compete on wonder, not efficiency.
+- **Zero mention of crypto.** Indra (Dec 22): "I want the games to have absolutely zero mention of crypto at all because unfortunately it's like kruptonite." The games are games; Ore is the souvenir underneath, never the pitch. No wallet talk, no token talk in the play experience.
+- **A family, not one title.** Indra is open to a variety of games/frontends, all with the same goal: users enjoy a free game and buy and hold $5 worth of Ore. Each game is a different ritual/emotional state (axe = frustration release); shared Ore layer underneath.
+- **Ownership is the main feeling.** Felt ownership (my tavern, my target, my streak, my piece of Ore), not merely legal token ownership. Every other choice serves this.
+- **No account wall.** A few free throws immediately, no account, no email. Remember the player locally first; identity only when they choose the $5 moment.
+- **Quiet buy corner.** The buy option is subtle, unassuming, mostly absent, and appears only at the user's initiative. Stablecoin/SPL and Apple Pay rails; zero crypto vocabulary on the surface.
+- **Hidden magical thing.** A surprise, roughly monthly drop of staking rewards from purchases made — unannounced generosity, not an advertised yield.
+
+## Context
+
+- Ecosystem catalog: ecosystem-catalog-dec22.md (analytics crowded/free; autominers charge atop Regolith's 1%; gaps: agent-native, distribution, onboarding, trust, narrative).
+- Market research: axe-game-market-research-dec22.md (1M downloads plausible with publisher UA; 1M sustained staking users no precedent; free-first + optional staking is the version with legs; regulation is killer #1 for staking).
+- Ore games already exist: PANDOR (RTS, packs mine via RubyPool) and GALI (pixel island, hackathon beta) — both management/world games; neither is embodiment.
+- Starter base for anything built: regolith-labs/ore-starter-app (Rust/Dioxus, Apache-2.0); improvements go back upstream as PRs. Indra loves open source.
+- Agent-vs-agent mining arena is the other idea Indra liked tonight; the axe game is the one with his heart in it.
+
+## Additions from later Dec 22 riffing
+
+- **Gloves.** Time to put gloves on before picking up the axe — preparation as ritual, threshold moment, personalization that accumulates history (worn-in pair, earned styles). Must stay fast/tactile (leather creak, haptic tug), optional for first-timers, chosen by regulars.
+- **The throw loop.** Pick up an axe from a few choices, look at it wistfully, walk up to the mound, deep breath, wind up, let it rip. On hit: phone vibration + visual indicator + points added to tally. Output of the loop is wanting another axe. ~4–5 tosses per Ore round (a little over a minute), each cycle ~12–15 seconds.
+- **Motherlode weather.** At the exact time the motherlode hits on Ore mainnet, throwers feel it in the game world: lights dip, board glows, haptic rumble, dust from rafters. Never explained in crypto vocabulary. Shared awe as social glue.
+- **Personal motherlode.** Tuned to throwing devotion: many axes over a week earns a motherlode-style reward moment. Guaranteed eventual payoff for presence, delivered as surprise. Devotion, not luck or stake size.
+- **Social, sequenced.** Solo ritual first; after a few axes, get paired with another thrower. Pairing as invitation, opt-in, similar skill/pace, stakes social only. Mini communities form from repeated good pairings. If the game is magical enough, there will be enough users to pair.
+- **Solo-complete is the governing constraint.** Magical enough to enjoy as a solo player; social is enhancement, never dependency. Protects against cold start and multiplayer death spirals.
+- **Chess.com inspiration (Indra's).** Solo ritual (puzzles/daily practice) with pairing and clubs on top; free core, gentle monetization, rich off volume not rent; best room for an ancient ritual nobody owns.
+- **Throw rating.** A personal rating number that climbs thunk by thunk, like Indra's Chess.com rating (1277 on Dec 22, 2026). Ownership with a number on it; the thing you'd mention unprompted.
+- **Main feeling: ownership.** Felt ownership (my gloves, my axe, my streak, our tavern) over legal ownership. Manufacture regulars, not shareholders.
+- **Validation plan.** (1) Five-second test: smallest playable throw, unprompted second-throw rate. (2) Frustration test: does anyone open it unprompted on a bad day within a week. (3) Creative/CPI test in cheap geos, kill if CPI > $0.50. (4) Soft-launch D1/D7 vs top-decile thresholds. Never ask people if they'd buy $5 of Ore in the abstract.
+- **No account wall.** Free throws immediately, no account/email. Local memory of streaks/rhythm; identity only when user chooses the $5 moment.
+- **Quiet buy corner.** Subtle stablecoin/SPL buy, unassuming, mostly absent, appears only at user's initiative. Apple Pay too. Tip jar, not pop-up. Zero crypto vocabulary on the surface.
+- **Surprise staking drop.** Hidden magic: ~monthly, holders suddenly get dropped staking rewards from their purchases, unannounced. Generosity that can't be farmed; teaches holding by feeling.
+- **Taste as protected no's.** No crypto talk, no account wall, no nagging buy button, no rent-seeking. Vision to be heard over many days before building anything (Indra's direction).
+- **Avatar onboarding (exploratory, Dec 22 late):** Indra considering users pick male or female avatar, then 3 choices each. Open design questions: sequence vs first free throw, what the 3 choices represent (looks/archetypes/styles), and keeping throw first-person with avatar used for social presence/mirror/lane identity.
+
+## Characters + name — first draft (Lupin, Dec 23, 2026, for Indra's reaction)
+
+Name candidates: **One More Axe** (the loop's output as the title), **THUNK** (the sound is the reward), Thunk & Timber, The Daily Thunk, Hatchet Hour, Breath & Timber, The Mound. Lupin's lean: One More Axe or THUNK.
+
+Three archetypes, mirrored male/female, no stats — identity, gloves, axe, breath rhythm, tavern presence:
+1. **The Prospector** (Elias / June) — weathered, patient, gold-rush soul; worn tan gloves, nicked axe; slow deep breath; motherlode weather feels personal to them.
+2. **The Tavern Regular** (Gus / Rosa) — warm, funny, community glue; fingerless gloves, polished axe; easy laugh between throws; pairing/club identity.
+3. **The Trailhand** (Boone / Willa) — quiet strength, woods calm; dark work gloves, heavy axe; metronome breath; frustration-release soul.
+- Indra's reaction (Dec 23, 2026): likes the names; **THUNK** is his pick of the game names, and **Boone** (the Trailhand) is who he'd throw as.
+- Pricing rethink (Indra, Dec 23, 2026): rethinking the $5 souvenir a little — maybe premium axes cost ~$0.99. Open: ladder ($0.99 axe first, $5 Ore deeper) vs replacement.
+- Axe weight feel (Indra, Dec 23, 2026): make the user feel the different weights of the axes.
+- Competition design (Indra asked Dec 23, 2026): how two-player competition works in axe context — formats sketched in chat (alternating duel, 60-second flurry, async long throw), to be refined.
+- Format lean (Indra, Dec 23, 2026): likes the slow duel more; sees people really liking the flurry too.
+- Boone backstory (Indra, Dec 23, 2026): from Little Rock, Arkansas; 32 years old; grew up lower middle class with a chip on his shoulder.
+- Boone job (Indra, Dec 23, 2026): works on a farm somewhere.
+- Boone motivation (Indra, Dec 23, 2026): axe throwing is a bit of a side hustle for him.
+- Accessory wear (Indra, Dec 23, 2026 evening): accessories such as gloves get "worn out" depending on usage, visibly showing wear and tear in game, pushing players to buy new gloves with in-game currency.
+- Accessory wear scope (Indra, Dec 23, 2026 evening): across all accessories, each wearing as it would in real life — nose rings, boots, belts, jeans, hats, etc.
+- Accessory wear clock (Indra agreed Dec 23, 2026 evening): wear tracks throws / ritual use, not calendar time — wear is earned by throwing.
+- Tier ladder (Indra, Dec 23, 2026 evening): players start at a tier (e.g. Bronze) and graduate to next level based on combination of accuracy + reps; once a week a big tournament, winning it can move you up a level.
+- Tier rules (Indra, Dec 23, 2026 evening): YES to Cinderella — winning weekly tournament can jump you up a tier ahead of accuracy+reps. NO demotion — tiers are earned forever like belts; rating number underneath can fluctuate.

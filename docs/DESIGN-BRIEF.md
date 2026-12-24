@@ -97,3 +97,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Name brainstorm round 2 (Dec 23, 2026 evening): sound (THUNK, Thwack, Clunk), craft (Whetstone, Strop, Bevel, Grain), wood/place (Timber, Hearth, Kindling, Cordwood, Sawdust, Lane), ritual (Exhale, Settle, Windup, Release), tavern (Chits, Regulars, Till, Lastcall), character (Boone), abstract (Mound, Ring, Bullseye, Split, Stickit). THUNK vs Whetstone poles; Indra wants more ideas.
 - Name direction (Indra, Dec 23, 2026 evening): likes Keeper but not quite it.
 - Name status (Indra, Dec 23, 2026 evening): keep THUNK for now (after Keeper/Sawyer exploration).
+- Character roster (Indra, Dec 23, 2026 evening): Sawyer is the next character after Boone and Willa.

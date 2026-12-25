@@ -112,3 +112,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Sub-agent story shaping (Indra, Dec 24, 2026): sub-agents within guardrails help shape character stories; no inappropriate stuff; game owners can see what's going on with those stories.
 - IP dream (Indra, Dec 24, 2026): if characters built well enough, future Netflix miniseries/movie/TV show making characters real — pie-in-the-sky, potential major revenue.
 - Ani Willa art received (Dec 24, 2026, Omni Louisville notecards, docs/willa-ani/): accessories — silver glitter headband, black shoe, pink circular pin with blonde girl in yellow dress, black backpack with yellow smiley face + grey front pocket; top — patchwork AC/DC tee, pink/yellow quadrants, mismatched sleeves; pants — bright blue flared jeans, gold button. Credit Ani; incorporate faithfully in final art.
+- Willa shoes correction (Ani via Indra, Dec 24, 2026): worn Adidas look with stripes, not plain black shoes.

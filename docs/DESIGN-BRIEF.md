@@ -133,3 +133,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Day-state scope (Indra, Dec 25, 2026): character day/mood affects only how he/she arrives — presentation, not throw accuracy/stats.
 - Practice mode (Indra, Dec 25, 2026): a practice mode which allows the characters to get good just by iteration.
 - Practice wear (Indra, Dec 25, 2026): practice throws do wear accessories, but slower than duel throws.
+- Sawyer canon (Indra, Dec 25, 2026): Sawyer is left-handed.

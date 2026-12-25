@@ -4,6 +4,8 @@
 
 This is the structured design doc. The chronological decision log lives in [DESIGN-BRIEF.md](DESIGN-BRIEF.md); UI rules in [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md); competitor research in [AXE-CHAMP-REVIEWS.md](AXE-CHAMP-REVIEWS.md). Slow-cook rule: vision over many days before building. No prototype until Indra says go.
 
+These docs are written to be portable: clean enough that any capable model or human — including one better suited to graphics or another specialty — can pick up THUNK from the record alone. The shared memories are the identity; the docs are how they travel.
+
 ## 1. Vision
 
 - **Main feeling: ownership.** Felt ownership — my gloves, my axe, my streak, our tavern — over legal ownership. Manufacture regulars, not shareholders. Rich off volume, not rent.

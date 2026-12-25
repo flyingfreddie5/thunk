@@ -115,3 +115,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Willa shoes correction (Ani via Indra, Dec 24, 2026): worn Adidas look with stripes, not plain black shoes.
 - Willa face (Indra, Dec 24, 2026): Ani will make the face as a separate art project; current card face is placeholder until hers arrives.
 - Willa headband correction (Ani via Indra, Dec 24, 2026): plain gray, not silver/glitter.
+- Willa jeans correction (Indra, Dec 24, 2026): a little more worn out — she is poor. Faded, patched, frayed hems.

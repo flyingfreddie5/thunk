@@ -122,3 +122,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Willa axe (Ani/Indra, Dec 24, 2026): slightly bigger in proportion.
 - Willa earrings (Ani drawing Dec 24, 2026, docs/willa-ani/earrings.jpg): mismatched blue studs — round deep-blue in each lobe, small square teal stud above one.
 - Willa earrings correction (Ani, Dec 24, 2026): much smaller, earlobe only (normal piercing spot, the dangly bit), nothing on top of ear. Supersedes square-stud-above reading.
+- Willa earrings final (Ani, Dec 24, 2026): keep teal square, smaller, right above blue round stud, both in earlobe area.

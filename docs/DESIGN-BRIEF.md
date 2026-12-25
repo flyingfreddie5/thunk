@@ -145,3 +145,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Docs purpose (Indra, Dec 25, 2026): structured docs so that if a different model much better suited for graphics etc. is needed, there are clean docs for them — portability/handoff by design.
 - Sawyer family canon (Indra, Dec 25, 2026): Sawyer has a half sister 10 years older than him — her mom is Mexican — and he also has a little brother.
 - Sawyer's half sister named (Indra, Dec 25, 2026): Alma — chosen over Rosa/Marisol finalists. 38, her mom is Mexican.
+- Sawyer's little brother name leaning (Indra, Dec 25, 2026): Alfred, called Alfie.

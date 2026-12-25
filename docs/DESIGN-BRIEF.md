@@ -124,3 +124,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Willa earrings correction (Ani, Dec 24, 2026): much smaller, earlobe only (normal piercing spot, the dangly bit), nothing on top of ear. Supersedes square-stud-above reading.
 - Willa earrings final (Ani, Dec 24, 2026): keep teal square, smaller, right above blue round stud, both in earlobe area.
 - Willa earrings placement (Ani, Dec 24, 2026): teal square in middle lobe right above blue, not ear canal.
+- Willa card quality (Indra, Dec 24, 2026): repeated edits made face melty/pixelated; restored clean pre-earring version, earrings added tiny by hand. Future edits: start from clean base, minimal passes.

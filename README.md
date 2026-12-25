@@ -23,15 +23,18 @@ THUNK is a free, magical axe-throwing ritual game. You pick up an axe, feel its 
 
 ## Status
 
-Vision and design phase. No prototype yet — deliberately. The full design brief, as it evolves, lives in [docs/DESIGN-BRIEF.md](docs/DESIGN-BRIEF.md).
+Vision and design phase. No prototype yet — deliberately. The structured design document lives in [docs/DESIGN.md](docs/DESIGN.md); the chronological decision log in [docs/DESIGN-BRIEF.md](docs/DESIGN-BRIEF.md).
 
 ## Characters
 
-Three archetypes, mirrored male/female, no stats — identity, gloves, axe, breath rhythm:
+Meant for greatness without necessarily knowing it — to different degrees. Indra builds the characters; Ani designed Willa's wardrobe by hand.
 
-- **The Prospector** (Elias / June) — patient, weathered, gold-rush soul.
-- **The Tavern Regular** (Gus / Rosa) — warm, funny, community glue.
-- **The Trailhand** (Boone / Willa) — quiet strength. Boone: 32, Little Rock, Arkansas, lower middle class, chip on his shoulder, works on a farm. Axe throwing is his side hustle.
+- **Boone** — 32, Little Rock, Arkansas. Lower middle class, chip on his shoulder, works on a farm. Axe throwing is his side hustle.
+- **Willa** — 19, Cleveland, Ohio. Grew up poor; waitress. Gray headband, patchwork AC/DC tee, smiley backpack, worn Adidas.
+- **Sawyer** — 28, Cedar Rapids, Iowa. Dad's successful carpentry business; still in it, looking for his calling. Left-handed.
+- **Jack** — 63, Oakland, California. Successful tech career, retired, young at heart, having fun throwing axes.
+
+Between sessions, characters live their own lives. You log in to see what they're up to, not just to throw.
 
 ## Open source
 

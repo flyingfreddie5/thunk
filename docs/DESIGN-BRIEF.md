@@ -120,3 +120,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Willa age look (Indra, Dec 24, 2026): should look a little older — mature 19, grown up fast; Ani face project still to come.
 - Willa height (Ani, Dec 24, 2026): a little taller, lanky.
 - Willa axe (Ani/Indra, Dec 24, 2026): slightly bigger in proportion.
+- Willa earrings (Ani drawing Dec 24, 2026, docs/willa-ani/earrings.jpg): mismatched blue studs — round deep-blue in each lobe, small square teal stud above one.

@@ -135,3 +135,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Practice wear (Indra, Dec 25, 2026): practice throws do wear accessories, but slower than duel throws.
 - Sawyer canon (Indra, Dec 25, 2026): Sawyer is left-handed.
 - Practice board (Indra approved shape Dec 25, 2026): practice mode has its own separate board, shaped differently from duel leaderboard — personal bests first (tightest grouping, longest stick streak, most improved week; racing yesterday's character), consistency over volume (days practiced, not total throws), character-specific improvement curve as biography, friends/mini-community opt-in only, no global shame rank. Duel board answers who's best; practice board answers who's becoming.
+- Improvement curve (Indra, Dec 25, 2026): likes the idea of an improvement curve per character — visible becoming over time.

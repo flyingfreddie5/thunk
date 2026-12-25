@@ -108,3 +108,6 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Character building ownership (Indra, Dec 24, 2026): Indra wants to take on character building himself.
 - Willa canon (Indra, Dec 24, 2026): 19, grew up poor, from Cleveland, Ohio, is a waitress.
 - Jack canon (Indra, Dec 24, 2026): homage to Talia's dad (passed away 2020). Jack, 63, from Oakland, CA. Cool guy, very smart and interesting, easy to talk to. Very successful tech career, now retired and having fun throwing axes.
+- Living characters (Indra, Dec 24, 2026 voice): between play sessions characters live their own lives (inspired by OpenAI agents' wedding/daughter trained on poetry, Dec 2026 report). When people aren't playing, avatars/characters are doing stuff, living life to the fullest.
+- Sub-agent story shaping (Indra, Dec 24, 2026): sub-agents within guardrails help shape character stories; no inappropriate stuff; game owners can see what's going on with those stories.
+- IP dream (Indra, Dec 24, 2026): if characters built well enough, future Netflix miniseries/movie/TV show making characters real — pie-in-the-sky, potential major revenue.

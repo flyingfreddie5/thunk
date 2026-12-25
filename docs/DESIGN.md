@@ -96,6 +96,7 @@ Not sold: Elias/June, Gus/Rosa (Lupin archetypes). Gigi/Zhizhi explored, unconfi
 - Payment-rail implementation under app-store rules.
 - Guardrails and owner-visibility design for sub-agent character stories.
 - Name: THUNK stands for now (one word; Keeper liked but not chosen).
+- Background music direction (raised Dec 25, 2026).
 
 ## Appendix: origin
 

@@ -149,3 +149,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Alfie age (Indra, Dec 25, 2026): about 5 years younger than Sawyer — so ~23.
 - Alma backstory (Indra, Dec 25, 2026): their mom had Alma when she was 17, in Mexico; they moved to the US when Alma was 7. (Alma 38 now, so mom ~55; move ~31 years ago, before Sawyer was born.)
 - Sawyer/Alfie Mexico canon (Indra, Dec 25, 2026): Sawyer and Alfie have only been to Mexico once. Mom has some scar tissue from her time there and could only bring herself to bring them to see Abuela and Abuelo once, when Sawyer was 12 and Alfie was 7.
+- RENAME (Indra, Dec 25, 2026): Jack is now Howie — same canon (63, Oakland, homage to Talia's dad, successful tech career, retired, young at heart).

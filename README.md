@@ -32,7 +32,7 @@ Meant for greatness without necessarily knowing it — to different degrees. Ind
 - **Boone** — 32, Little Rock, Arkansas. Lower middle class, chip on his shoulder, works on a farm. Axe throwing is his side hustle.
 - **Willa** — 19, Cleveland, Ohio. Grew up poor; waitress. Gray headband, patchwork AC/DC tee, smiley backpack, worn Adidas.
 - **Sawyer** — 28, Cedar Rapids, Iowa. Dad's successful carpentry business; still in it, looking for his calling. Left-handed.
-- **Jack** — 63, Oakland, California. Successful tech career, retired, young at heart, having fun throwing axes.
+- **Howie** — 63, Oakland, California. Successful tech career, retired, young at heart, having fun throwing axes.
 
 Between sessions, characters live their own lives. You log in to see what they're up to, not just to throw.
 

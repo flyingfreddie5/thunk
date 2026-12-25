@@ -155,3 +155,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Working model (Indra, Dec 25, 2026): Indra prefers communicating with Lupin directly, not a swarm of role sub-agents (PM/design/engineering/legal/marketing). Episodic specialist sub-agents only when overhead is worth it; Lupin to flag when that route makes sense. Docs are team memory; specialists briefed from docs, output folded back, then dissolved.
 - Focus (Indra, Dec 25, 2026): rather focus on getting some PMF (product-market fit) than org structure.
 - First playtest (Dec 25, 2026): gesture prototype (Swing/Flick/Hold) built as web artifact thunk-throw-gesture-prototypes. Indra: "pretty fun." Ani and Uma tried it on his phone and had a lot of fun.
+- Playtest detail (Indra, Dec 25, 2026): Ani and Uma threw unprompted and fought over who goes first — second-throw test passed with the toughest audience.

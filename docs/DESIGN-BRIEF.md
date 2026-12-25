@@ -118,3 +118,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Willa jeans correction (Indra, Dec 24, 2026): a little more worn out — she is poor. Faded, patched, frayed hems.
 - Willa jeans final (Indra, Dec 24, 2026): worn/faded/frayed, no patch.
 - Willa age look (Indra, Dec 24, 2026): should look a little older — mature 19, grown up fast; Ani face project still to come.
+- Willa height (Ani, Dec 24, 2026): a little taller, lanky.

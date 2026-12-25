@@ -132,3 +132,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Day-in-the-life lead-in mechanic (Indra, Dec 25, 2026 voice): when a character comes into play in whichever mode, the player gets a sense of what has been happening leading up to that moment in the character's day. Examples: morning throw after Boone went out partying the night before and is a little hungover; Sawyer a little off after an argument with his dad about not being as involved in the carpentry business as his dad wants. Loop: users log in not just to play (obviously fun) but to get a sense of what their character is up to.
 - Day-state scope (Indra, Dec 25, 2026): character day/mood affects only how he/she arrives — presentation, not throw accuracy/stats.
 - Practice mode (Indra, Dec 25, 2026): a practice mode which allows the characters to get good just by iteration.
+- Practice wear (Indra, Dec 25, 2026): practice throws do wear accessories, but slower than duel throws.

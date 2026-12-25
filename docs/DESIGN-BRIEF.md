@@ -146,3 +146,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Sawyer family canon (Indra, Dec 25, 2026): Sawyer has a half sister 10 years older than him — her mom is Mexican — and he also has a little brother.
 - Sawyer's half sister named (Indra, Dec 25, 2026): Alma — chosen over Rosa/Marisol finalists. 38, her mom is Mexican.
 - Sawyer's little brother name leaning (Indra, Dec 25, 2026): Alfred, called Alfie.
+- Alfie age (Indra, Dec 25, 2026): about 5 years younger than Sawyer — so ~23.

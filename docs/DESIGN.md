@@ -28,7 +28,7 @@ Indra owns character building; Lupin records canon exactly, asks sharpening ques
 
 - **Boone** — 32, Little Rock, Arkansas. Grew up lower middle class with a chip on his shoulder. Works on a farm; axe throwing is a side hustle. Indra's thrower.
 - **Willa** — 19, Cleveland, Ohio. Grew up poor; waitress. Wardrobe designed by Ani (handmade art, Dec 24, 2026, in `docs/willa-ani/`): plain gray headband, patchwork AC/DC tee (pink/yellow quadrants, mismatched sleeves), pink pin, black backpack with yellow smiley face, worn blue flared jeans (no patch), worn Adidas with stripes, tiny blue round + teal square studs in the earlobe. Taller/lankier, looks a little older than 19, bigger axe. Face is Ani's separate art project; current card face is a placeholder.
-- **Sawyer** — 28, Cedar Rapids, Iowa. Dad owned a successful carpentry business; Sawyer is still involved but looking for something else that would be his calling. **Left-handed.** Has a half sister, **Alma**, 10 years older (her mom is Mexican), and a little brother, **Alfred (Alfie)**.
+- **Sawyer** — 28, Cedar Rapids, Iowa. Dad owned a successful carpentry business; Sawyer is still involved but looking for something else that would be his calling. **Left-handed.** Has a half sister, **Alma**, 10 years older (her mom is Mexican), and a little brother, **Alfred (Alfie)**, about 5 years younger (~23).
 - **Jack** — 63, Oakland, CA. Homage to Talia's dad (passed away 2020). Cool guy, very smart and interesting, easy to talk to. Very successful tech career, now retired and having fun throwing axes. Young at heart.
 
 Not sold: Elias/June, Gus/Rosa (Lupin archetypes). Gigi/Zhizhi explored, unconfirmed.

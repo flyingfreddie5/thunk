@@ -156,3 +156,5 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Focus (Indra, Dec 25, 2026): rather focus on getting some PMF (product-market fit) than org structure.
 - First playtest (Dec 25, 2026): gesture prototype (Swing/Flick/Hold) built as web artifact thunk-throw-gesture-prototypes. Indra: "pretty fun." Ani and Uma tried it on his phone and had a lot of fun.
 - Playtest detail (Indra, Dec 25, 2026): Ani and Uma threw unprompted and fought over who goes first — second-throw test passed with the toughest audience.
+
+- Dec 27, 2026: Willa is an only child; her dad is/was a chef and her mom is a 2nd grade elementary teacher. (Indra)

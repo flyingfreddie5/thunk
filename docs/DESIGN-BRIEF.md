@@ -158,3 +158,5 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Playtest detail (Indra, Dec 25, 2026): Ani and Uma threw unprompted and fought over who goes first — second-throw test passed with the toughest audience.
 
 - Dec 27, 2026: Willa is an only child; her dad is/was a chef and her mom is a 2nd grade elementary teacher. (Indra)
+
+- Dec 27, 2026: Willa's dad's occupation changed from chef to security guard. (Indra)

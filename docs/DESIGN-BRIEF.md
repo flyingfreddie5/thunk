@@ -160,3 +160,5 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Dec 27, 2026: Willa is an only child; her dad is/was a chef and her mom is a 2nd grade elementary teacher. (Indra)
 
 - Dec 27, 2026: Willa's dad's occupation changed from chef to security guard. (Indra)
+
+- Dec 28, 2026: Indra plans to incorporate some of his own life stories into Boone's character. Told Ani the same day (she had asked what "dad's thrower" means — Boone is who Indra will play as). (Indra)

@@ -165,3 +165,5 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 
 - Axe look (Indra, Dec 29, 2026): make the axe a lot sleeker — reference: Ancient Smithy Viking-style axe. Long gracefully curved dark wood haft, carved dragon/serpent relief near the head, flared knob pommel; sleek bearded steel head, bright polished cutting edge, intricate silver Celtic/Norse knotwork engraving across blade and poll. Prototype axe updated to match.
 - Mini competition playtest (Indra, Dec 29, 2026): Indra wants to test a mini competition vs Tal or the kids, playing against each other on different devices. Building THUNK Mini Competition space: room-code join, alternating Slow Duel throws, live synced scoreboard, sleek Viking axe.
+
+- Dec 29, 2026: For the Mini Competition, Indra decided Flick only (not Swing/Hold). Broader THUNK gesture choice (Flick vs Hold overall) remains open; this decision is scoped to the mini competition.

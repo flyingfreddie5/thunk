@@ -164,3 +164,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Dec 28, 2026: Indra plans to incorporate some of his own life stories into Boone's character. Told Ani the same day (she had asked what "dad's thrower" means — Boone is who Indra will play as). (Indra)
 
 - Axe look (Indra, Dec 29, 2026): make the axe a lot sleeker — reference: Ancient Smithy Viking-style axe. Long gracefully curved dark wood haft, carved dragon/serpent relief near the head, flared knob pommel; sleek bearded steel head, bright polished cutting edge, intricate silver Celtic/Norse knotwork engraving across blade and poll. Prototype axe updated to match.
+- Mini competition playtest (Indra, Dec 29, 2026): Indra wants to test a mini competition vs Tal or the kids, playing against each other on different devices. Building THUNK Mini Competition space: room-code join, alternating Slow Duel throws, live synced scoreboard, sleek Viking axe.

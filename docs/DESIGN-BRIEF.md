@@ -167,3 +167,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Mini competition playtest (Indra, Dec 29, 2026): Indra wants to test a mini competition vs Tal or the kids, playing against each other on different devices. Building THUNK Mini Competition space: room-code join, alternating Slow Duel throws, live synced scoreboard, sleek Viking axe.
 
 - Dec 29, 2026: For the Mini Competition, Indra decided Flick only (not Swing/Hold). Broader THUNK gesture choice (Flick vs Hold overall) remains open; this decision is scoped to the mini competition.
+- Dec 29, 2026: Indra will not release THUNK until players can be invited by text with a direct game link. iOS space menu has no Share link (web Library does); Invite collaborators is Instagram-based; in-game "Text the invite" button added but carries no game URL because the space cannot mint one. Feedback to Muse team drafted Dec 29.

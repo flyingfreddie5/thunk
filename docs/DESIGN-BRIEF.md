@@ -170,3 +170,4 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 - Dec 29, 2026: Indra will not release THUNK until players can be invited by text with a direct game link. iOS space menu has no Share link (web Library does); Invite collaborators is Instagram-based; in-game "Text the invite" button added but carries no game URL because the space cannot mint one. Feedback to Muse team drafted Dec 29.
 
 - Boone canon (Indra, Dec 29, 2026 evening): lower middle class (not poor), youngest of three siblings, precocious as a child, stayed in the same house his whole childhood pretty much.
+- Boone rethink (Indra, Dec 29, 2026 evening): farm angle retired — Sawyer already has the blue-collar family (carpentry), and Boone must be very different from Sawyer. Boone is the systems guy: precocious with numbers/patterns, axe throwing rewards the same pattern brain. Specific job not yet chosen (dispatching/logistics/bookkeeping were Lupin's examples, not canon).

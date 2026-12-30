@@ -168,3 +168,5 @@ Three archetypes, mirrored male/female, no stats — identity, gloves, axe, brea
 
 - Dec 29, 2026: For the Mini Competition, Indra decided Flick only (not Swing/Hold). Broader THUNK gesture choice (Flick vs Hold overall) remains open; this decision is scoped to the mini competition.
 - Dec 29, 2026: Indra will not release THUNK until players can be invited by text with a direct game link. iOS space menu has no Share link (web Library does); Invite collaborators is Instagram-based; in-game "Text the invite" button added but carries no game URL because the space cannot mint one. Feedback to Muse team drafted Dec 29.
+
+- Boone canon (Indra, Dec 29, 2026 evening): lower middle class (not poor), youngest of three siblings, precocious as a child, stayed in the same house his whole childhood pretty much.
